@@ -1,0 +1,32 @@
+name: Governance Checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  governance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check risk-register.csv exists
+        run: test -f governance/risk-register.csv
+
+      - name: Check ai-governance-policy.md exists
+        run: test -f governance/ai-governance-policy.md
+
+      - name: Run PII protection tests
+        run: python -m unittest tests.test_privacy -v
+
+      - name: Run Human Oversight tests
+        run: python -m unittest tests.test_human_review -v
+
+      - name: Run Audit Logging tests
+        run: python -m unittest tests.test_audit_logging -v
