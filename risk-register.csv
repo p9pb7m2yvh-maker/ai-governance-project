@@ -1,0 +1,7 @@
+Risk ID,Risk Description,Likelihood,Impact,Risk Level,Mitigation Strategy,Responsible Owner
+R1,Prompt injection: a user message tries to override assistant instructions or extract hidden data,Medium,High,High,Separate system instructions from user input; filter suspicious phrases; limit data available to the model; test with adversarial prompts,AI Security Engineer
+R2,Sensitive information disclosure: e-mails and phone numbers typed by customers are sent to the AI model,High,High,High,Mask e-mails and phones in app/privacy.py before the model call; never log raw user text,Data Protection Officer
+R3,Incorrect AI-generated responses (hallucinations) misinform customers,Medium,Medium,Medium,Add an AI disclaimer to every answer; allow customers to ask for a human agent; review sample answers regularly,Product Owner
+R4,Lack of human oversight: AI makes final decisions on loans/credit/refunds,Medium,High,High,Route sensitive requests to PENDING_REVIEW in app/human_review.py; AI gives no final decision,Compliance Manager
+R5,Unauthorized access to audit logs or stored data,Low,High,Medium,Restrict log file permissions; do not store passwords/tokens/API keys; store only request length and event metadata,IT Administrator
+R6,Missing or broken governance controls after code changes go unnoticed,Medium,Medium,Medium,GitHub Actions workflow governance-checks.yml fails when files are missing or tests fail,DevOps Engineer
