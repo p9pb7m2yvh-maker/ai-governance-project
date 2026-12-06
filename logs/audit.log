@@ -1,0 +1,13 @@
+{"timestamp": "2026-12-06T07:57:32+00:00", "event_type": "USER_REQUEST_RECEIVED", "details": {"length": 36}}
+{"timestamp": "2026-12-06T07:57:32+00:00", "event_type": "HUMAN_REVIEW_REQUESTED", "details": {"reason": "trigger: loan"}}
+{"timestamp": "2026-12-06T07:57:32+00:00", "event_type": "GOVERNANCE_CONTROL_TRIGGERED", "details": {"control": "HUMAN_OVERSIGHT"}}
+{"timestamp": "2026-12-06T07:57:32+00:00", "event_type": "USER_REQUEST_RECEIVED", "details": {"length": 28}}
+{"timestamp": "2026-12-06T07:57:32+00:00", "event_type": "AI_RESPONSE_GENERATED", "details": {"response_length": 73}}
+{"timestamp": "2026-12-06T07:57:32+00:00", "event_type": "USER_REQUEST_RECEIVED", "details": {"length": 44}}
+{"timestamp": "2026-12-06T07:57:32+00:00", "event_type": "PII_DETECTED_AND_MASKED", "details": {"emails": 1, "phones": 1}}
+{"timestamp": "2026-12-06T07:57:32+00:00", "event_type": "GOVERNANCE_CONTROL_TRIGGERED", "details": {"control": "PII_PROTECTION"}}
+{"timestamp": "2026-12-06T07:57:32+00:00", "event_type": "AI_RESPONSE_GENERATED", "details": {"response_length": 77}}
+{"timestamp": "2026-12-06T07:57:33+00:00", "event_type": "USER_REQUEST_RECEIVED", "details": {"length": 44}}
+{"timestamp": "2026-12-06T07:57:33+00:00", "event_type": "PII_DETECTED_AND_MASKED", "details": {"emails": 1, "phones": 1}}
+{"timestamp": "2026-12-06T07:57:33+00:00", "event_type": "GOVERNANCE_CONTROL_TRIGGERED", "details": {"control": "PII_PROTECTION"}}
+{"timestamp": "2026-12-06T07:57:33+00:00", "event_type": "AI_RESPONSE_GENERATED", "details": {"response_length": 77}}
